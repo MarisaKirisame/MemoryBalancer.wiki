@@ -1,6 +1,6 @@
 Code Structure
 
-There are 3 things in the MemBalancer:
+There are 2 things in the MemBalancer:
 * Runtime, which represent a single runtime with its own heap and gc.
 * Controller, which manage a bunch of runtime by controlling memory allowance, occasionally forcing gc + shrink.
 
